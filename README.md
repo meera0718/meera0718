@@ -1,6 +1,6 @@
 # Hi, I'm Meera V! 👋
 
-### Computer Science Engineering Student | AI/ML Enthusiast | Software Developer
+### Computer Science Engineering Student | Cybersecurity Enthusiast | AI/ML Learner 
 
 I'm a Computer Science Engineering student at **Saranathan College of Engineering**, passionate about Artificial Intelligence, Machine Learning, Cybersecurity, and building technology-driven solutions to real-world problems.
 
