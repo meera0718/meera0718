@@ -20,7 +20,6 @@ I believe in learning by building, continuous improvement, and using technology 
 
 - 🎓 Pursuing B.E. in Computer Science and Engineering, currently in **3rd Semester** at Saranathan College of Engineering.
 - 📊 CGPA: **9.48/10**
-- 🏅 Ranked 5th across the college in first year.
 - 🧠 Interested in Artificial Intelligence, Machine Learning, and Cybersecurity.
 - 💻 Exploring Full-Stack Development and intelligent software systems.
 - 🏆 Hackathon participant and research presentation enthusiast.
